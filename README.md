@@ -84,4 +84,4 @@ foreach ($config("server") as $key => $value) {
 
 ## Licence
 
-MIT — see [LICENSE](LICENSE).
+MPL 2.0 — see [LICENSE](LICENSE).
