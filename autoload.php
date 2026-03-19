@@ -3,7 +3,7 @@
      * Project Name:    Wingman — Cortex — Autoloader
      * Created by:      Angel Politis
      * Creation Date:   Feb 23 2026
-     * Last Modified:   Mar 14 2025
+     * Last Modified:   Mar 19 2026
     /*/
 
     /**
@@ -18,10 +18,10 @@
      * Non-optional dependencies declared in manifest.json are bootstrapped
      * automatically by requiring each dependency module's own autoload.php.
      *
-     * This file is a no-op when Wingman\Autoloader is already active —
+     * This file is a no-op when Wingman\Vortex is already active —
      * that package handles all Wingman\* namespaces generically.
      */
-    if (class_exists("Wingman\\Autoloader\\Autoloader", false)) return;
+    if (class_exists("Wingman\\Vortex\\Autoloader", false)) return;
 
     $manifestPath = __DIR__ . DIRECTORY_SEPARATOR . "manifest.json";
 
@@ -52,8 +52,6 @@
     });
 
     foreach ($manifest["dependencies"] ?? [] as $dependency) {
-        if (($dependency["optional"] ?? false) === true) continue;
-
         $packageName = is_string($dependency) ? $dependency : ($dependency["package"] ?? null);
         if (!is_string($packageName)) continue;
 
