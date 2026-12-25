@@ -18,7 +18,7 @@
      * An exception thrown when a mutation is attempted on a configuration — or a specific namespace
      * within one — that has been frozen via `freeze()` or `freezeNamespace()`.
      * @package Wingman\Cortex\Exceptions
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     class FrozenConfigurationException extends RuntimeException implements Exception {

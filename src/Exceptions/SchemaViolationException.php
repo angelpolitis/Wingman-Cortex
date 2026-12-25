@@ -19,7 +19,7 @@
      * This exception is collected per key by `ConfigurationSchema::validate()` and is re-thrown wrapped
      * inside a `ConfigurationSchemaException` by `ConfigurationSchema::assert()`.
      * @package Wingman\Cortex\Exceptions
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     class SchemaViolationException extends RuntimeException implements Exception {

@@ -35,7 +35,7 @@
      *   for classic behaviour where `true`/`false` are returned as `"1"` and `""`.
      *
      * @package Wingman\Cortex\Parsers
-     * @author  Angel Politis <info@angelpolitis.com>
+     * @author  Angel Politis <apolitis@calideck.com>
      * @since   1.0
      */
     class IniParser implements ParserInterface {

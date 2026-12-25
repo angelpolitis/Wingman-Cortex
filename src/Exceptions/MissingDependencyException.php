@@ -19,7 +19,7 @@
      * currently installed. The most common case is calling `setEmitter()` when the
      * `Wingman/Corvus` package is absent.
      * @package Wingman\Cortex\Exceptions
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     class MissingDependencyException extends RuntimeException implements Exception {

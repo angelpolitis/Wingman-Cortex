@@ -23,7 +23,7 @@
          * A thin extension of the Corvus `Emitter` used by `Configuration` to fire `cortex.changed`
          * signals on the active Corvus bus. Defined only when the `Wingman/Corvus` package is present.
          * @package Wingman\Cortex\Bridge\Corvus
-         * @author Angel Politis <info@angelpolitis.com>
+         * @author Angel Politis <apolitis@calideck.com>
          * @since 1.0
          */
         class Emitter extends \Wingman\Corvus\Emitter {}
@@ -33,7 +33,7 @@
          * A null-object stub that replaces the Corvus `Emitter` when `Wingman/Corvus` is not
          * installed. Every method returns `$this` and no signals are ever fired.
          * @package Wingman\Cortex\Bridge\Corvus
-         * @author Angel Politis <info@angelpolitis.com>
+         * @author Angel Politis <apolitis@calideck.com>
          * @since 1.0
          */
         class Emitter {

@@ -24,7 +24,7 @@
      * No configuration data is read here; all methods are write-path operations.
      *
      * @package Wingman\Cortex\Traits
-     * @author  Angel Politis <info@angelpolitis.com>
+     * @author  Angel Politis <apolitis@calideck.com>
      * @since   1.0
      */
     trait CanImport {

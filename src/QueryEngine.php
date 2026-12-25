@@ -26,7 +26,7 @@
      * `Configuration $config` argument is read-only except where a snapshot is assembled.
      *
      * @package Wingman\Cortex
-     * @author  Angel Politis <info@angelpolitis.com>
+     * @author  Angel Politis <apolitis@calideck.com>
      * @since   1.0
      */
     class QueryEngine {

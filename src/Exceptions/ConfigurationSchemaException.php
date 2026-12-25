@@ -19,7 +19,7 @@
      * Wraps the full set of per-key `SchemaViolationException` instances so that callers can inspect
      * every failure in a single catch block rather than dealing with interruptions mid-validation.
      * @package Wingman\Cortex\Exceptions
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     class ConfigurationSchemaException extends RuntimeException implements Exception {

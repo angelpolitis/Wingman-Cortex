@@ -20,7 +20,7 @@
      * (primitives, nullable, union, class names); the Verix bridge supports the full DSL.
      *
      * @package Wingman\Cortex\Interfaces
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     interface ValidatorInterface {

@@ -25,7 +25,7 @@
      * `REPLACE`, which preserves the pre-existing `array_replace_recursive` behaviour.
      *
      * @package Wingman\Cortex\Enums
-     * @author  Angel Politis <info@angelpolitis.com>
+     * @author  Angel Politis <apolitis@calideck.com>
      * @since   1.0
      */
     enum MergeStrategy {

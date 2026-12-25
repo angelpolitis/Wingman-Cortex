@@ -24,7 +24,7 @@
      * same pattern as the Helix, Verix, and Locator Asserter traits, delegating result recording to the abstract
      * `recordAssertion` method that the consuming test class must supply.
      * @package Wingman\Cortex\Bridge\Argus\Traits
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     trait Asserter {

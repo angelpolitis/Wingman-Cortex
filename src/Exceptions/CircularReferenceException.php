@@ -19,7 +19,7 @@
      * a chain of `${key}` references that eventually points back to itself, making resolution
      * impossible without infinite recursion.
      * @package Wingman\Cortex\Exceptions
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     class CircularReferenceException extends RuntimeException implements Exception {

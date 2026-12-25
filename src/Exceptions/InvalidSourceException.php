@@ -19,7 +19,7 @@
      * directory path, or supported input type. This typically indicates a misconfigured
      * import call or an incorrect path passed at boot time.
      * @package Wingman\Cortex\Exceptions
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     class InvalidSourceException extends InvalidArgumentException implements Exception {

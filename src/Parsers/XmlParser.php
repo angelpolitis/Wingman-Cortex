@@ -32,7 +32,7 @@
      *   `simplexml_load_file()`. Common values: `LIBXML_NOERROR`, `LIBXML_NOWARNING`.
      *
      * @package Wingman\Cortex\Parsers
-     * @author  Angel Politis <info@angelpolitis.com>
+     * @author  Angel Politis <apolitis@calideck.com>
      * @since   1.0
      */
     class XmlParser implements ParserInterface {

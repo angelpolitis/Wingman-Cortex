@@ -22,7 +22,7 @@
      * - `false` (default) — an ordinary `set()` or `mergeFlat()` attempted to overwrite a constant.
      * - `true`            — `setConst()` tried to redefine an already-registered constant.
      * @package Wingman\Cortex\Exceptions
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     class ConstantViolationException extends RuntimeException implements Exception {

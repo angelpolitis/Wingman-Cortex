@@ -28,7 +28,7 @@
      * - A context that limits interpolation to a specific sub-expression whitelist.
      *
      * @package Wingman\Cortex\Interfaces
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     interface InterpolationContext {

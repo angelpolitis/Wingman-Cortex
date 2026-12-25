@@ -30,7 +30,7 @@
      * the Verix bridge be installed.
      *
      * @package Wingman\Cortex\Validation
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     class NativeValidator implements ValidatorInterface {

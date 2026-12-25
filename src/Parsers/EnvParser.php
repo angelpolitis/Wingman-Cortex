@@ -33,7 +33,7 @@
      * common PHP environment access mechanisms reflect the values.
      *
      * @package Wingman\Cortex\Parsers
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     class EnvParser implements ParserInterface {

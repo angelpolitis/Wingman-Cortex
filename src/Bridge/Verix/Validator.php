@@ -25,7 +25,7 @@
          * range constraints, string formats, struct shapes, tuples, and all other Verix node types.
          * This class is only defined when the `Wingman/Verix` package is available.
          * @package Wingman\Cortex\Bridge\Verix
-         * @author Angel Politis <info@angelpolitis.com>
+         * @author Angel Politis <apolitis@calideck.com>
          * @since 1.0
          */
         class Validator implements ValidatorInterface {
@@ -57,7 +57,7 @@
      * Install `Wingman/Verix` to unlock range constraints, struct shapes, string formats, and the
      * full Verix DSL.
      * @package Wingman\Cortex\Bridge\Verix
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     class Validator extends NativeValidator {}

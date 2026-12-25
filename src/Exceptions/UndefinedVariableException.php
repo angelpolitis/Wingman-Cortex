@@ -17,7 +17,7 @@
     /**
      * An exception thrown when a variable is accessed before it is defined.
      * @package Wingman\Cortex\Exceptions
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     class UndefinedVariableException extends RuntimeException implements Exception {

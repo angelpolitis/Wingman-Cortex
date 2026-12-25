@@ -26,7 +26,7 @@
      * unchanged. This prevents remote code execution via crafted configuration values.
      *
      * @package Wingman\Cortex
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     class Interpolator {

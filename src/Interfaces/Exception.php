@@ -16,7 +16,7 @@
      * without needing to enumerate individual exception classes.
      *
      * @package Wingman\Cortex\Interfaces
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     interface Exception {}

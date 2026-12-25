@@ -15,7 +15,7 @@
     /**
      * Marks a class property as configurable, meaning that it can be set via a configuration file and accessed via the `Configuration` class.
      * @package Wingman\Cortex\Attributes
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     #[Attribute(Attribute::TARGET_PROPERTY)]

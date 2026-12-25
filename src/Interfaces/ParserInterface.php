@@ -18,7 +18,7 @@
      * parser options or need to maintain reusable, stateful parsing logic.
      *
      * @package Wingman\Cortex\Interfaces
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     interface ParserInterface {

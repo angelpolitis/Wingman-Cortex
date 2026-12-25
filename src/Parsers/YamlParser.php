@@ -40,7 +40,7 @@
      *   `Yaml::PARSE_EXCEPTION_ON_INVALID_TYPE`, `Yaml::PARSE_OBJECT_FOR_MAP`.
      *
      * @package Wingman\Cortex\Parsers
-     * @author  Angel Politis <info@angelpolitis.com>
+     * @author  Angel Politis <apolitis@calideck.com>
      * @since   1.0
      */
     class YamlParser implements ParserInterface {

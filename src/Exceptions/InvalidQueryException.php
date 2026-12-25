@@ -19,7 +19,7 @@
      * or `getRaw()`, which only support single-key resolution. Multi-value queries must be routed
      * through `search()` instead.
      * @package Wingman\Cortex\Exceptions
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     class InvalidQueryException extends InvalidArgumentException implements Exception {

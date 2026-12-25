@@ -22,7 +22,7 @@
      * - The registry can be queried, extended, or replaced independently of the data store.
      * - Unit tests can reset the registry without needing a `Configuration` instance at all.
      * @package Wingman\Cortex
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     class ConfigurationRegistry {

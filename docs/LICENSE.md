@@ -1,6 +1,6 @@
 # Wingman Framework
 
-**Copyright (c) 2018-2026 Angel Politis [info@angelpolitis.com](mailto:info@angelpolitis.com)**
+**Copyright (c) 2018-2026 Angel Politis [apolitis@calideck.com](mailto:apolitis@calideck.com)**
 
 ---
 

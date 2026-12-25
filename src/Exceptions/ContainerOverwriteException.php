@@ -19,7 +19,7 @@
      * (an associative-array node in the data tree) with a scalar value without the `$force` flag.
      * Forcing the overwrite is permitted but must be explicit to prevent accidental data loss.
      * @package Wingman\Cortex\Exceptions
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     class ContainerOverwriteException extends RuntimeException implements Exception {

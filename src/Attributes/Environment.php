@@ -40,7 +40,7 @@
      * }
      * ```
      * @package Wingman\Cortex\Attributes
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     #[Attribute(Attribute::TARGET_CLASS | Attribute::TARGET_PROPERTY)]

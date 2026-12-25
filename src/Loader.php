@@ -21,7 +21,7 @@
     /**
      * A class responsible for loading configuration data from various sources (arrays, files, directories) and formats (JSON, YAML, etc.).
      * @package Wingman\Cortex
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     class Loader {

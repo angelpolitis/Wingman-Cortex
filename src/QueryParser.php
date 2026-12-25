@@ -12,7 +12,7 @@
     /**
      * A class that provides parsing capabilities for Cortex queries.
      * @package Wingman\Cortex
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     class QueryParser {

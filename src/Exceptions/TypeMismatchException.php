@@ -18,7 +18,7 @@
      * An exception thrown when a configuration value does not match the expected type demanded by a
      * typed accessor such as `getString()`, `getInt()`, `getFloat()`, `getBool()`, or `getArray()`.
      * @package Wingman\Cortex\Exceptions
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     class TypeMismatchException extends RuntimeException implements Exception {

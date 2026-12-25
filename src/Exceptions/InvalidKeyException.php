@@ -19,7 +19,7 @@
      * not conform to the expected syntax (e.g., empty name segment, missing required components,
      * or illegal characters in the expression).
      * @package Wingman\Cortex\Exceptions
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     class InvalidKeyException extends InvalidArgumentException implements Exception {
