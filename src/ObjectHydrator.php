@@ -3,7 +3,7 @@
      * Project Name:    Wingman — Cortex — Object Hydrator
      * Created by:      Angel Politis
      * Creation Date:   Mar 13 2026
-     * Last Modified:   Mar 14 2026
+     * Last Modified:   Mar 25 2026
     /*/
 
     # Use the Cortex namespace.
@@ -42,7 +42,7 @@
      * snapshot data is automatically cleaned up when the configuration is garbage-collected — no
      * manual teardown required.
      * @package Wingman\Cortex
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     class ObjectHydrator {
@@ -166,6 +166,10 @@
                     continue;
                 }
 
+                if ($value instanceof Scope) {
+                    $value = $value->getValue();
+                }
+
                 if ($schema !== null) {
                     $validator ??= new Validator();
                     $errors     = $validator->check($schema, $value);
@@ -242,6 +246,10 @@
                     }
 
                     continue;
+                }
+
+                if ($value instanceof Scope) {
+                    $value = $value->getValue();
                 }
 
                 $prop->setValue($instance, $value);

@@ -26,7 +26,7 @@
      * owning `Configuration`; this trait owns only the type-validation layer.
      *
      * @package Wingman\Cortex\Traits
-     * @author  Angel Politis <info@angelpolitis.com>
+     * @author  Angel Politis <apolitis@calideck.com>
      * @since   1.0
      */
     trait HasTypedAccessors {
@@ -167,7 +167,7 @@
         /**
          * Returns a flat keyed projection of the specified configuration keys.
          * Unlike `getMany()`, the output keys are normalised to the bare segment path (environment
-         * and namespace prefixes are stripped), making the result suitable for passing directly
+         * and namespace prefices are stripped), making the result suitable for passing directly
          * as named arguments or constructor options to third-party code.
          * @param array<string|UnitEnum|Variable> $keys    The keys to project.
          * @param mixed                           $default The default value for any absent key (default: `null`).

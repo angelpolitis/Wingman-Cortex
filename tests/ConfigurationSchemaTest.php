@@ -10,9 +10,9 @@
     namespace Wingman\Cortex\Tests;
 
     # Import the following classes to the current scope.
-    use Wingman\Argus\Attributes\Define;
-    use Wingman\Argus\Attributes\Group;
-    use Wingman\Argus\Test;
+    use Wingman\Argus\Testing\Attributes\Define;
+    use Wingman\Argus\Testing\Attributes\Group;
+    use Wingman\Argus\Testing\Test;
     use Wingman\Cortex\Configuration;
     use Wingman\Cortex\ConfigurationRegistry;
     use Wingman\Cortex\ConfigurationSchema;
@@ -23,7 +23,7 @@
      * validation against a configuration, required vs optional keys, section
      * support, and the assert() shorthand that throws on violation.
      * @package Wingman\Cortex\Tests
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     class ConfigurationSchemaTest extends Test {

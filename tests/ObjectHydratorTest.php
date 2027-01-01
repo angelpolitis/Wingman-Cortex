@@ -10,9 +10,9 @@
     namespace Wingman\Cortex\Tests;
 
     # Import the following classes to the current scope.
-    use Wingman\Argus\Attributes\Define;
-    use Wingman\Argus\Attributes\Group;
-    use Wingman\Argus\Test;
+    use Wingman\Argus\Testing\Attributes\Define;
+    use Wingman\Argus\Testing\Attributes\Group;
+    use Wingman\Argus\Testing\Test;
     use Wingman\Cortex\Attributes\Configurable;
     use Wingman\Cortex\Configuration;
     use Wingman\Cortex\ConfigurationRegistry;
@@ -25,7 +25,7 @@
      * key-map hydration, static property hydration, capture, and schema
      * derivation from annotated classes.
      * @package Wingman\Cortex\Tests
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     class ObjectHydratorTest extends Test {

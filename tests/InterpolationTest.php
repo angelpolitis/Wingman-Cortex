@@ -10,9 +10,9 @@
     namespace Wingman\Cortex\Tests;
 
     # Import the following classes to the current scope.
-    use Wingman\Argus\Attributes\Define;
-    use Wingman\Argus\Attributes\Group;
-    use Wingman\Argus\Test;
+    use Wingman\Argus\Testing\Attributes\Define;
+    use Wingman\Argus\Testing\Attributes\Group;
+    use Wingman\Argus\Testing\Test;
     use Wingman\Cortex\Exceptions\CircularReferenceException;
     use Wingman\Cortex\Interpolator;
     use Wingman\Cortex\Variable;
@@ -22,7 +22,7 @@
      * variable resolution, array recursion, missing-variable fallback, and the
      * circular-reference guard.
      * @package Wingman\Cortex\Tests
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     class InterpolationTest extends Test {

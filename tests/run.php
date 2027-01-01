@@ -6,7 +6,7 @@
      * Last Modified:   Mar 14 2025
     /*/
 
-    use Wingman\Argus\Tester;
+    use Wingman\Argus\Testing\Tester;
 
     require_once __DIR__ . "/../autoload.php";
 

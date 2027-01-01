@@ -10,16 +10,16 @@
     namespace Wingman\Cortex\Tests;
 
     # Import the following classes to the current scope.
-    use Wingman\Argus\Attributes\Define;
-    use Wingman\Argus\Attributes\Group;
-    use Wingman\Argus\Test;
+    use Wingman\Argus\Testing\Attributes\Define;
+    use Wingman\Argus\Testing\Attributes\Group;
+    use Wingman\Argus\Testing\Test;
     use Wingman\Cortex\QueryParser;
 
     /**
      * Tests for the `QueryParser` class, verifying query compilation, path
      * resolution, segment matching, delimiter handling, and wildcard expansion.
      * @package Wingman\Cortex\Tests
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     class QueryParserTest extends Test {

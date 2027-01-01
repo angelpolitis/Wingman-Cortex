@@ -3,7 +3,7 @@
      * Project Name:    Wingman — Cortex — Scope
      * Created by:      Angel Politis
      * Creation Date:   Feb 13 2026
-     * Last Modified:   Mar 14 2026
+     * Last Modified:   Mar 25 2026
     /*/
 
     # Use the Cortex namespace.
@@ -21,7 +21,7 @@
     /**
      * A class that represents a variable scope during interpolation.
      * @package Wingman\Cortex
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     class Scope implements IteratorAggregate, Countable, ArrayAccess {
@@ -141,6 +141,16 @@
          */
         public function getRaw (string|UnitEnum|Variable $key): mixed {
             return $this->owner->getRaw($this->getRelativeVariable($key));
+        }
+
+        /**
+         * Gets the concrete value represented by the current scope path.
+         * @return mixed The underlying value of the current scope.
+         */
+        public function getValue () : mixed {
+            return $this->owner
+                ->getBucket($this->namespace)
+                ->get(new Variable($this->path, $this->namespace, $this->owner->getName()));
         }
 
         /**

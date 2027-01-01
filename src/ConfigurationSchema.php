@@ -34,12 +34,12 @@
      * $schema->assert($config); // throws ConfigurationSchemaException if invalid
      * ```
      * @package Wingman\Cortex
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     class ConfigurationSchema {
         /**
-         * The stack of active section prefixes. Each call to `section()` pushes a name onto the
+         * The stack of active section prefices. Each call to `section()` pushes a name onto the
          * stack; each call to `endSection()` pops the most recent one. Keys registered via `set()`
          * and `setOptional()` are prefixed with the dot-joined stack, so nested calls compound:
          * `section("db")->section("primary")` produces the prefix `"db.primary"`.

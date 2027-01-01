@@ -26,7 +26,7 @@
      * All methods are pure readers; no mutation of `$this` state occurs here.
      *
      * @package Wingman\Cortex\Traits
-     * @author  Angel Politis <info@angelpolitis.com>
+     * @author  Angel Politis <apolitis@calideck.com>
      * @since   1.0
      */
     trait CanExport {
@@ -76,7 +76,7 @@
 
         /**
          * Exports the configuration in a flattened format, optionally including namespace and
-         * environment names as key prefixes.
+         * environment names as key prefices.
          *
          * When `$withNamespace` is `true` all buckets are merged into a single flat map keyed by
          * `"{namespace}/{key}"`. When `$withEnvironment` is additionally `true` and the instance has

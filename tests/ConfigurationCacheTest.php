@@ -11,9 +11,9 @@
 
     # Import the following classes to the current scope.
     use RuntimeException;
-    use Wingman\Argus\Attributes\Define;
-    use Wingman\Argus\Attributes\Group;
-    use Wingman\Argus\Test;
+    use Wingman\Argus\Testing\Attributes\Define;
+    use Wingman\Argus\Testing\Attributes\Group;
+    use Wingman\Argus\Testing\Test;
     use Wingman\Cortex\Configuration;
     use Wingman\Cortex\ConfigurationCache;
     use Wingman\Cortex\ConfigurationRegistry;
@@ -23,7 +23,7 @@
      * existence checks, round-trip serialisation, staleness detection,
      * and error handling for missing or malformed cache files.
      * @package Wingman\Cortex\Tests
-     * @author Angel Politis <info@angelpolitis.com>
+     * @author Angel Politis <apolitis@calideck.com>
      * @since 1.0
      */
     class ConfigurationCacheTest extends Test {
